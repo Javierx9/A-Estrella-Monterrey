@@ -1,0 +1,8 @@
+# Transbordos contemplados en el enunciado.
+# tiempo_segundos: SUPUESTO (caminar entre andenes + espera media del siguiente tren).
+# tiempo_movilidad_reducida_segundos: recorrido con ascensores. SUPUESTO: 1,5 veces el tiempo normal.
+# accesible: si el transbordo tiene itinerario adaptado. 
+estacion,linea_a,linea_b,tiempo_segundos,tiempo_movilidad_reducida_segundos,accesible
+cuauhtemoc,L1,L2,240,360,si
+felix_u_gomez,L1,L3,180,270,si
+general_i_zaragoza,L2,L3,180,270,si

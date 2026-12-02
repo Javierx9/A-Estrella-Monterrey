@@ -1,0 +1,47 @@
+# Estaciones
+# id: nombre que le damos para que el programa lo emplee
+# nombre: nombre de la estacion
+# latitud y longitud: Wikidata, propiedad P625 (coordenadas). 
+# subterranea: plano del enunciado, recuadro "Estaciones subterráneas".
+# accesible: estaciones accesibles para usuarios con movilidad reducida.
+# etiqueta: posición del nombre en el mapa (E, O, N, S, NE, NO, SE, SO, VN y VS en vertical, DNE y DSO en diagonal).
+# wikidata: id del elemento. Informacion obtenida de aqui: https://query.wikidata.org/
+id,nombre,latitud,longitud,subterranea,accesible,etiqueta,wikidata
+talleres,Talleres,25.753889,-100.365278,no,si,E,Q5577009
+san_bernabe,San Bernabé,25.748333,-100.361667,no,si,E,Q7413415
+unidad_modelo,Unidad Modelo,25.741944,-100.355000,no,si,E,Q11704892
+aztlan,Aztlán,25.732222,-100.347500,no,si,E,Q4832997
+penitenciaria,Penitenciaría,25.723333,-100.342500,no,si,O,Q5838201
+alfonso_reyes,Alfonso Reyes,25.716111,-100.342500,no,si,O,Q4722092
+mitras,Mitras,25.705556,-100.342500,no,si,O,Q6882381
+simon_bolivar,Simón Bolívar,25.699040,-100.343240,no,si,O,Q7521431
+hospital,Hospital,25.691944,-100.344167,no,si,O,Q5908309
+edison,Edison,25.686944,-100.333611,no,si,SO,Q5338357
+central,Central,25.686944,-100.324444,no,si,S,Q5060242
+cuauhtemoc,Cuauhtémoc,25.686111,-100.316944,si,si,NO,Q430129
+del_golfo,Del Golfo,25.685120,-100.306630,no,si,VN,Q5252894
+felix_u_gomez,Félix U. Gómez,25.683889,-100.296667,no,si,NE,Q5442345
+parque_fundidora,Parque Fundidora,25.683611,-100.288056,no,si,VS,Q7139636
+y_griega,Y Griega,25.683333,-100.279444,no,si,VS,Q8046142
+eloy_cavazos,Eloy Cavazos,25.680000,-100.264167,no,si,VS,Q5367234
+lerdo_de_tejada,Lerdo de Tejada,25.679722,-100.252778,no,si,VS,Q6528782
+exposicion,Exposición,25.679444,-100.245556,no,si,VS,Q5421595
+sendero,Sendero,25.768611,-100.292778,no,si,O,Q7450223
+santiago_tapia,Santiago Tapia,25.759444,-100.295556,no,si,O,Q5400505
+san_nicolas,San Nicolás,25.752500,-100.298056,no,si,O,Q6119480
+anahuac,Anáhuac,25.740278,-100.302500,no,si,O,Q4778485
+universidad,Universidad,25.724444,-100.308333,no,si,O,Q7894229
+ninos_heroes,Niños Héroes,25.717222,-100.311111,no,si,O,Q7042318
+regina,Regina,25.707900,-100.314100,si,si,O,Q7308422
+general_anaya,General Anaya,25.696944,-100.316667,si,si,NO,Q5531691
+alameda,Alameda,25.676944,-100.318333,si,si,O,Q4705851
+fundadores,Fundadores,25.672220,-100.318760,si,si,O,Q8963097
+padre_mier,Padre Mier,25.668880,-100.315440,si,si,O,Q599734
+general_i_zaragoza,General I. Zaragoza,25.667778,-100.310278,si,si,SO,Q5647490
+santa_lucia,Santa Lucía,25.671400,-100.298550,no,si,S,Q106808112
+colonia_obrera,Colonia Obrera,25.677890,-100.297660,no,si,SO,Q106808111
+metalurgicos,Metalúrgicos,25.691020,-100.295820,no,si,E,Q106808110
+colonia_moderna,Colonia Moderna,25.700460,-100.292600,no,si,E,Q106808109
+ruiz_cortines,Ruiz Cortines,25.703750,-100.287960,no,si,E,Q88742158
+los_angeles,Los Ángeles,25.708120,-100.281710,no,si,E,Q106808107
+hospital_metropolitano,Hospital Metropolitano,25.713760,-100.273590,no,si,E,Q106808106

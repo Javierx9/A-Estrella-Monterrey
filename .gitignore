@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+# Incidencias registradas por el usuario al usar la aplicación
+incidencias.csv
+incidencias.csv.lock
+.incidencias-*.tmp
+canjes.csv
+canjes.csv.lock

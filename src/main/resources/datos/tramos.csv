@@ -1,0 +1,44 @@
+# Tiempos entre estaciones consecutivas aportados por el grupo
+# L1: https://metromonterrey.com/wp-content/uploads/2022/07/Horario_Metro_Monterrey_Linea_1_Talleres_Exposicion.pdf
+# L2: https://metromonterrey.com/wp-content/uploads/2022/07/Horario_Metro_Monterrey_Linea_2.pdf
+# L3: https://metromonterrey.com/wp-content/uploads/2022/07/Horario_Metro_Monterrey_Linea_3.pdf
+# Fecha de ultima consulta: 21/10/2026
+linea,origen,destino,tiempo_segundos,horario_inicio
+L1,talleres,san_bernabe,120,Horario de las 5:00
+L1,san_bernabe,unidad_modelo,120,Horario de las 5:00
+L1,unidad_modelo,aztlan,120,Horario de las 5:00
+L1,aztlan,penitenciaria,120,Horario de las 5:00
+L1,penitenciaria,alfonso_reyes,120,Horario de las 5:00 
+L1,alfonso_reyes,mitras,120,Horario de las 5:00
+L1,mitras,simon_bolivar,120,Horario de las 5:00
+L1,simon_bolivar,hospital,120,Horario de las 5:00 
+L1,hospital,edison,120,Horario de las 5:00
+L1,edison,central,120,Horario de las 5:00
+L1,central,cuauhtemoc,120,Horario de las 5:00
+L1,cuauhtemoc,del_golfo,120,Horario de las 5:00
+L1,del_golfo,felix_u_gomez,120,Horario de las 5:00
+L1,felix_u_gomez,parque_fundidora,120,Horario de las 5:00
+L1,parque_fundidora,y_griega,120,Horario de las 5:00
+L1,y_griega,eloy_cavazos,120,Horario de las 5:00
+L1,eloy_cavazos,lerdo_de_tejada,120,Horario de las 5:00
+L1,lerdo_de_tejada,exposicion,120,Horario de las 5:00
+L2,sendero,santiago_tapia,60,Horario de las 5:00
+L2,santiago_tapia,san_nicolas,120,Horario de las 5:00
+L2,san_nicolas,anahuac,120,Horario de las 5:00
+L2,anahuac,universidad,180,Horario de las 5:00
+L2,universidad,ninos_heroes,120,Horario de las 5:00
+L2,ninos_heroes,regina,120,Horario de las 5:00
+L2,regina,general_anaya,60,Horario de las 5:00
+L2,general_anaya,cuauhtemoc,120,Horario de las 5:00
+L2,cuauhtemoc,alameda,120,Horario de las 5:00
+L2,alameda,fundadores,60,Horario de las 5:00
+L2,fundadores,padre_mier,60,Horario de las 5:00
+L2,padre_mier,general_i_zaragoza,120,Horario de las 5:00
+L3,general_i_zaragoza,santa_lucia,120,Horario de las 5:00
+L3,santa_lucia,colonia_obrera,60,Horario de las 5:00
+L3,colonia_obrera,felix_u_gomez,120,Horario de las 5:00
+L3,felix_u_gomez,metalurgicos,120,Horario de las 5:00
+L3,metalurgicos,colonia_moderna,120,Horario de las 5:00
+L3,colonia_moderna,ruiz_cortines,60,Horario de las 5:00
+L3,ruiz_cortines,los_angeles,120,Horario de las 5:00
+L3,los_angeles,hospital_metropolitano,120,Horario de las 5:00

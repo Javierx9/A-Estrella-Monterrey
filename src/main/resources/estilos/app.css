@@ -1,0 +1,45 @@
+/* Estilos de la aplicación. Casi todo usa el aspecto por defecto de JavaFX (Modena). */
+
+.root {
+    -fx-font-size: 13px;
+}
+
+/* Títulos de cada bloque del panel izquierdo y de los diálogos */
+.titulo {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.texto-suave {
+    -fx-text-fill: #666666;
+}
+
+.aviso {
+    -fx-text-fill: #b04a00;
+}
+
+.mapa {
+    -fx-background-color: white;
+    -fx-border-color: #c0c0c0;
+}
+
+/* Tablas hechas con GridPane (coste y traza de A*) */
+.tabla-cabecera {
+    -fx-font-weight: bold;
+    -fx-background-color: #e4e4e4;
+    -fx-padding: 3 5 3 5;
+}
+
+.tabla-celda {
+    -fx-padding: 3 5 3 5;
+}
+
+/* Fila de la traza en la que A* saca la meta */
+.tabla-meta {
+    -fx-background-color: #d6f0d6;
+}
+
+/* Reportes resueltos o falsos en la lista de incidencias */
+.reporte-cerrado {
+    -fx-opacity: 0.55;
+}

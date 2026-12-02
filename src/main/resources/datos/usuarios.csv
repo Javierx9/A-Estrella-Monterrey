@@ -1,0 +1,18 @@
+# Cuentas del sistema de reportes y puntos (simulación local: la cuenta se elige en la aplicación).
+# id: identificador que se guarda en incidencias.csv y canjes.csv (minúsculas, sin espacios).
+# rol:
+#   admin    -> administrador (Diego): manda al personal comprobar las incidencias y toma la última
+#               decisión sobre cada una (resuelta o falsa).
+#   personal -> personal de la estación (Santi): revisa la incidencia para comprobar si es real y se
+#               lo comunica al administrador para que decida.
+#   usuario  -> usuarios: cada uno tiene su ruta habitual, reporta incidencias y va sumando su puntuación.
+# origen, destino: ruta habitual del usuario (ids de estaciones.csv). Al elegir el usuario en la aplicación
+#   se cargan en el origen y el destino. Vacíos si la cuenta no tiene ruta (administrador y personal).
+id,nombre,rol,origen,destino
+javier,Javier,usuario,talleres,exposicion
+claudio,Claudio,usuario,sendero,hospital_metropolitano
+miguel,Miguel,usuario,mitras,regina
+ana,Ana,usuario,universidad,felix_u_gomez
+marta,Marta,usuario,parque_fundidora,colonia_moderna
+diego,Diego,admin,,
+santi,Santi,personal,,
